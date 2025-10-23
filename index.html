@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <!-- Commit 1: estructura básica -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mi Página Web — Equipo</title>
+    <meta name="description" content="Proyecto colaborativo con HTML, CSS y JS" />
+
+    <!-- Persona 2 -->
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- Persona 3 -->
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- Commit 2: header -->
+    <header id="top">
+      <div class="container">
+        <h1 class="site-title">Mi Página Web</h1>
+        <nav>
+          <ul class="nav">
+            <li><a href="#about">Sobre Nosotros</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Commit 3: contenido principal -->
+    <main>
+      <section id="hero" class="seccion">
+        <div class="container">
+          <h2>Construimos algo genial en equipo</h2>
+          <p>Demostración del trabajo colaborativo con ramas y commits.</p>
+          <button id="btnAccion" class="btn">Haz clic aquí</button>
+        </div>
+      </section>
+
+      <section id="about" class="seccion">
+        <div class="container">
+          <h2>Sobre Nosotros</h2>
+          <p>
+            Este equipo está compuesto por tres integrantes, cada uno con una tarea específica:
+          </p>
+          <ul>
+            <li><b>Persona 1:</b> Estructura HTML</li>
+            <li><b>Persona 2:</b> Estilos CSS</li>
+            <li><b>Persona 3:</b> Funciones JS</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="servicios" class="seccion">
+        <div class="container grid-servicios">
+          <article class="card">
+            <h3>Diseño</h3>
+            <p>Estructuras limpias, semánticas y ordenadas.</p>
+          </article>
+          <article class="card">
+            <h3>Desarrollo</h3>
+            <p>Componentes accesibles y escalables.</p>
+          </article>
+          <article class="card">
+            <h3>Optimización</h3>
+            <p>Preparado para SEO, responsive y buenas prácticas.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contacto" class="seccion">
+        <div class="container">
+          <h2>Contacto</h2>
+          <form id="form-contacto" novalidate>
+            <div class="campo">
+              <label for="nombre">Nombre</label>
+              <input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required />
+            </div>
+            <div class="campo">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="tu@email.com" required />
+            </div>
+            <div class="campo">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe tu mensaje"></textarea>
+            </div>
+            <button type="submit" class="btn">Enviar</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Commit 4: footer -->
+    <footer>
+      <div class="container">
+        <p>&copy; <span id="anio"></span> Mi Página Web — Todos los derechos reservados.</p>
+        <ul class="social">
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Twitter</a></li>
+          <li><a href="#">LinkedIn</a></li>
+        </ul>
+        <a href="#top" class="back-to-top">Volver arriba ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
